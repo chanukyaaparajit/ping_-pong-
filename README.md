@@ -1,4 +1,4 @@
-# 🏓 NetPong – CS3205 Assignment 2 (Holi'25)
+# 🏓 NetPong – (Holi'25)
 
 A simple **two-player networked Ping Pong game** implemented in **C** using **ncurses** for graphics, **POSIX threads** for concurrency, and **sockets** for networking.  
 
